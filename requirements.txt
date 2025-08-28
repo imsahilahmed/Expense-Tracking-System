@@ -1,0 +1,7 @@
+streamlit-
+pandas
+pytest
+requests
+uvicorn
+mysql-connector-python
+pandas
