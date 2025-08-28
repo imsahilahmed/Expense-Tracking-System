@@ -19,4 +19,3 @@ requests (frontend ↔ backend communication)
 
 pytest (for tests)
 
-All dependencies are listed in requirements.txt. Install with:
